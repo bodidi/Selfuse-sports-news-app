@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:21:31.818391+00:00",
+  "updatedAt": "2026-12-20T22:53:14.368954+00:00",
   "matches": [
     {
       "id": "lol-115548681803406333",
@@ -237,186 +237,68 @@
   ],
   "articles": [
     {
-      "id": "30de45437185c625",
-      "sport": "nba",
-      "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks' victory",
-      "summary": "Dallas star Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks Saturday night, helping the Mavericks to a 128-107 victory over the Chicago Bulls at American Airli",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
-      "publishedAt": "2026-12-20T02:06:44-05:00",
-      "featured": true
-    },
-    {
-      "id": "e7da1aa1ba5b14f4",
-      "sport": "nba",
-      "title": "Shorthanded Lakers stay 'connected' in victory over Nuggets",
-      "summary": "Down two starters including league MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Los Angeles Lakers outlasted the Nuggets 114-106 on Saturday, with coach JJ Redick calling his team \"a very co",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "3add962927514715",
-      "sport": "nba",
-      "title": "NBA to strip Bucks of two first-round picks for Trent deal",
-      "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr., and it is stripping them of two first-round picks.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "ade5893e97d45f2b",
-      "sport": "nba",
-      "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
-      "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "d5983fffd13c0e2c",
-      "sport": "nba",
-      "title": "Brown calls out starting five after 'inconsistent' Knicks lose to Wizards",
-      "summary": "The Knicks' starting five, long a source of championship strength for the franchise, was called out after coach Mike Brown watched his club lose to the short-handed Wizards.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50825105/knicks-wade-too-many-dry-spells-loss-wizards",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "0430185f79621185",
-      "sport": "nba",
-      "title": "Sources: Knicks coaches, staffers have now all received rings",
-      "summary": "All Knicks coaches and staffers have now received their 2026 NBA championship rings, after months of delay for some, sources told ESPN.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50830798/sources-knicks-coaches-staffers-now-all-received-rings",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "ee64c2ce7413eeac",
-      "sport": "nba",
-      "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
-      "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "2d3863e283b6cd1c",
-      "sport": "nba",
-      "title": "Sources: Pacers' Haliburton (hamstring) to miss extended time",
-      "summary": "Pacers star Tyrese Haliburton will miss extended time due to an aggravated strain of his left hamstring, sources told ESPN's Shams Charania.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50820283/sources-pacers-haliburton-hamstring-miss-extended",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "52923de7f7d725ca",
-      "sport": "nba",
-      "title": "👀 Marks' trade season preview: Players, picks, deals to watch",
-      "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
-      "publishedAt": "2026-12-20T02:06:44-05:00"
-    },
-    {
-      "id": "1dcc48c131f987f9",
-      "sport": "nba",
-      "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
-      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr and the Bucks.",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
-      "publishedAt": "2026-12-19T21:46:26-05:00"
-    },
-    {
-      "id": "16e5e1384483f5ae",
+      "id": "b131a8b5eac93f56",
       "sport": "football",
-      "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
-      "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
-      "publishedAt": "2026-12-19T21:25:06-05:00",
-      "featured": true
-    },
-    {
-      "id": "a4c4b7560c54c17d",
-      "sport": "football",
-      "title": "How should USMNT fans feel about Martinez as next coach? Will he succeed?",
-      "summary": "ESPN's experts share their reactions to the expected hiring of Martinez as the USMNT's next coach.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50819933/roberto-martinez-coach-united-states-soccer",
-      "publishedAt": "2026-12-19T21:25:06-05:00"
-    },
-    {
-      "id": "5332f02148b0051a",
-      "sport": "football",
-      "title": "U.S. star Pulisic scores 50th goal for Milan in draw with Como",
-      "summary": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
-    },
-    {
-      "id": "5986db0df2b79a40",
-      "sport": "football",
-      "title": "Müller says some MLS players 'wouldn't play here' if they worked harder",
-      "summary": "Thomas Müller has once again criticized aspects of MLS, saying there are a number of players in the league who would be playing elsewhere if they worked harder.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50829342/thomas-muller-mls-players-work-cup-final-vancouver-whitecaps",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
-    },
-    {
-      "id": "0d3caabf7980e832",
-      "sport": "football",
-      "title": "Bloodied Barça keeper García suffers broken nose after collision with teammate",
-      "summary": "Barcelona coach Hansi Flick confirmed goalkeeper Joan García broke his nose in Saturday's 3-0 LaLiga win over Real Sociedad at Spotify Camp Nou.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
-    },
-    {
-      "id": "0f5032fb1f19320f",
-      "sport": "football",
-      "title": "Vancouver wins 1st MLS Cup title as New England loses 6th straight final",
-      "summary": "The Vancouver Whitecaps won their first MLS Cup title after defeating the New England Revolution 1-0 in Friday night's final.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50823158/mls-cup-2026-vancouver-whitecaps-new-england-revolution",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
-    },
-    {
-      "id": "e0ea5a2995fa7f04",
-      "sport": "football",
-      "title": "USMNT's Antonee Robinson sent off in Fulham defeat to Leeds",
-      "summary": "Antonee Robinson was sent off for two bookings inside the first half of Fulham's Premier League defeat against Leeds United.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50827554/antonee-robinson-usmnt-fulham-leeds",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
-    },
-    {
-      "id": "463da575c98cd11c",
-      "sport": "football",
-      "title": "🎅 Rating 2026's ugliest Christmas sweaters from top soccer teams",
+      "title": "🎅 Rating soccer's ugliest Christmas sweaters",
       "summary": "It's the most wonderful time of the year! We peruse the most stylish and garish sweaters that soccer clubs have made for fans to wear over the holidays.",
       "source": "ESPN Football",
       "url": "https://www.espn.com/soccer/story/_/id/50622089/rating-ugly-christmas-sweaters-knitwear-2026",
-      "publishedAt": "2026-12-19T21:01:27-05:00"
+      "publishedAt": "2026-12-20T17:29:15-05:00",
+      "featured": true
     },
     {
-      "id": "a3a838e6f0eecff7",
+      "id": "3213f6c0cd9dcb45",
       "sport": "football",
-      "title": "De Zerbi slams officials in Spurs defeat: 'We're waiting for another excuse'",
-      "summary": "Tottenham Hotspur head coach Roberto De Zerbi has lamented the decision not to award his side a \"clear penalty\" in his team's 2-1 defeat to Liverpool.",
+      "title": "Man United bottom of Premier League at Christmas, relegation fear intensifies",
+      "summary": "Manchester United will suffer the ignominy of being at the bottom of the Premier League table on Christmas Day after losing at Arsenal on Sunday.",
       "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50829920/tottenham-penalty-liverpool-roberto-de-zerbi",
-      "publishedAt": "2026-12-19T21:01:26-05:00"
+      "url": "https://www.espn.com/soccer/story/_/id/50838438/manchester-united-premier-league-bottom-christmas",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
     },
     {
-      "id": "78dad79ccc36a6ca",
+      "id": "51781acd30c982f9",
       "sport": "football",
-      "title": "Donnarumma backed by City boss Maresca despite error leaving him 'shaking'",
-      "summary": "Enzo Maresca has backed Gianluigi Donnarumma after the Manchester City goalkeeper made another error in the 2-1 win over Hull City.",
+      "title": "Pochettino: Bottom three a 'disaster' but Man United will survive",
+      "summary": "Mauricio Pochettino said it is a \"disaster\" for Manchester United to be in the Premier League relegation zone.",
       "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50828609/enzo-maresca-gianluigi-donnarumma-error-man-city-hull",
-      "publishedAt": "2026-12-19T21:01:26-05:00"
+      "url": "https://www.espn.com/soccer/story/_/id/50839496/mauricio-pochettino-man-united-relegation",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
+    },
+    {
+      "id": "39b0ba960ae017af",
+      "sport": "football",
+      "title": "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona",
+      "summary": "Kylian Mbappé celebrated his 28th birthday with two goals and an assist as Real Madrid beat Deportivo La Coruña.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/report/_/gameId/401882763",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
+    },
+    {
+      "id": "97a159ab4c202759",
+      "sport": "football",
+      "title": "Cristiano Ronaldo fails to edge closer to 1,000 goals, but notches crucial assist",
+      "summary": "Cristiano Ronaldo failed to add to his goal tally as he approaches number 1,000 for his career, but he still notched an assist in Al Nassr's 2-0 victory over Al Kholood.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50839529/cristiano-ronaldo-goals-assist-al-nassr-1000",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
+    },
+    {
+      "id": "8d582bc1455ca71f",
+      "sport": "football",
+      "title": "Sundowns' Arthur has emergency surgery after head injury in training",
+      "summary": "Mamelodi Sundowns have confirmed striker Arthur Sales was hospitalised with a serious head injury following a collision in Saturday training, leading to the postponement of Sunday's South African Premiership clash with Stellenbosch FC.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/espn/story/_/id/50837365/mamelodi-sundowns-arthur-sales-undergoes-emergency-surgery-head-injury-training",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
+    },
+    {
+      "id": "2b7af64dda0ea9b0",
+      "sport": "football",
+      "title": "O'Neil sacked by Ipswich as fear of Premier League relegation hots up",
+      "summary": "Gary O'Neil has been sacked by Ipswich Town after a 4-0 defeat to Brighton & Hove Albion.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50816620/ipswich-sack-gary-oneil-premier-league",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
     },
     {
       "id": "6b12d05567b101fc",
@@ -425,16 +307,188 @@
       "summary": "Wrexham manager Phil Parkinson said he was delighted that his team were able to give owner Ryan Reynolds the Christmas present of an \"important\" victory.",
       "source": "ESPN Football",
       "url": "https://www.espn.com/soccer/story/_/id/50828782/wrexham-ryan-reynolds-owner-qpr-championship-phil-parkinson",
-      "publishedAt": "2026-12-19T21:01:26-05:00"
+      "publishedAt": "2026-12-20T17:29:14-05:00"
     },
     {
-      "id": "0ce79b26a742e74f",
+      "id": "5332f02148b0051a",
       "sport": "football",
-      "title": "Arteta opens up on 'father figure' Pochettino, how he's lasted 7 years as Arsenal boss",
-      "summary": "Mikel Arteta, the Premier League's longest-serving boss, began life at Arsenal in a similar situation as Mauricio Pochettino now faces at Man United.",
+      "title": "U.S. star Pulisic scores 50th goal for Milan in draw with Como",
+      "summary": "Christian Pulisic scored his 50th goal for AC Milan in a 1-1 draw with Como at home on Saturday.",
       "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50825838/mikel-arteta-arsenal-man-united-pochettino",
-      "publishedAt": "2026-12-19T21:01:24-05:00"
+      "url": "https://www.espn.com/soccer/story/_/id/50828608/christian-pulisic-milan-usmnt-como",
+      "publishedAt": "2026-12-20T17:29:14-05:00"
+    },
+    {
+      "id": "5fdccf6c585648ba",
+      "sport": "nba",
+      "title": "Source: 76ers' Embiid (ankle) to be reevaluated in one week",
+      "summary": "76ers center Joel Embiid is out for Monday's game against the Charlotte Hornets with a left ankle sprain/bone bruise and will be reevaluated in one week.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50841347/source-joel-embiid-ankle-reevaluated-one-week",
+      "publishedAt": "2026-12-20T17:04:57-05:00",
+      "featured": true
+    },
+    {
+      "id": "04b407af9a5185a5",
+      "sport": "nba",
+      "title": "Magic's Bitadze out for season with ruptured pectoral tendon",
+      "summary": "Magic center Goga Bitadze will miss the remainder of the season due to a ruptured left pectoral tendon, the team announced Sunday.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50839858/magic-bitadze-season-ruptured-pectoral-tendon",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "e7ddd2a40534f256",
+      "sport": "nba",
+      "title": "Grizzlies rookie Boozer on verge of return from ankle injury",
+      "summary": "Grizzlies rookie Cameron Boozer appears to be on the verge of returning from a right ankle sprain that has kept him out since Nov. 21.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50840353/grizzlies-rookie-boozer-verge-return-ankle-injury",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "63d17854d2e679b6",
+      "sport": "nba",
+      "title": "In final outing as teenager, Flagg pours in 48 points in Mavericks victory",
+      "summary": "Cooper Flagg, 19, who checked out with 5:05 remaining, had 48 points, seven rebounds, eight assists, three steals and two blocks in helping the Mavericks to a 128-107 victory over the Bulls.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50835272/cooper-flagg-authors-48-point-night-mavericks-victory",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "a1e298ad4eee25c0",
+      "sport": "nba",
+      "title": "Short-handed Lakers stay 'connected,' close road trip with victory in Denver",
+      "summary": "Down two starters including MVP candidate Luka Doncic and finishing a road trip on the second night of a back-to-back, the Lakers outlasted the Nuggets 114-106, with coach JJ Redick calling his team \"a very connected group.\"",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50835675/shorthanded-lakers-rely-total-team-effort-victory",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "c370e2ae96bb932f",
+      "sport": "nba",
+      "title": "NBA to strip Bucks of two first-round picks over Trent deal",
+      "summary": "The NBA found the Bucks guilty of salary cap circumvention when they re-signed Gary Trent Jr. and is stripping them of two first-round picks.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50832043/sources-nba-finds-bucks-guilty-salary-cap-circumvention",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "ade5893e97d45f2b",
+      "sport": "nba",
+      "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+      "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "ee64c2ce7413eeac",
+      "sport": "nba",
+      "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+      "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "52923de7f7d725ca",
+      "sport": "nba",
+      "title": "👀 Marks' trade season preview: Players, picks, deals to watch",
+      "summary": "Happy NBA trade season! To celebrate, we're examining the top priorities, targets and draft assets -- and ESPN Trade Lab proposals -- for all 30 teams.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50782048/trade-deadline-preview-30-team-priorities",
+      "publishedAt": "2026-12-20T17:04:57-05:00"
+    },
+    {
+      "id": "54c6e11a004f5706",
+      "sport": "football",
+      "title": "Man United are bottom, but was loss at Arsenal the beginning of a turnaround?",
+      "summary": "Man United will spend Christmas bottom of the table for the first time since 1936, but Sunday's loss at Arsenal suggests relegation is no certainty.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50839437/manchester-united-lose-arsenal-bottom-table",
+      "publishedAt": "2026-12-20T14:59:04-05:00"
+    },
+    {
+      "id": "5209baca8e5ae163",
+      "sport": "football",
+      "title": "VAR review: Man United fortunate to get penalty decision",
+      "summary": "null",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "publishedAt": "2026-12-20T14:59:04-05:00"
+    },
+    {
+      "id": "1dcc48c131f987f9",
+      "sport": "nba",
+      "title": "Two lost picks, a $15M fine and the GM suspended: Why the NBA was hard on the Bucks",
+      "summary": "How does this compare to Kawhi? Our insiders answer the biggest questions about Gary Trent Jr. and the Bucks.",
+      "source": "ESPN NBA",
+      "url": "https://www.espn.com/nba/story/_/id/50832236/the-bucks-gary-trent-jr-cap-circumvention-faq",
+      "publishedAt": "2026-12-20T14:49:05-05:00"
+    },
+    {
+      "id": "7b6b112bfbf31f06",
+      "sport": "football",
+      "title": "Cody Gakpo shows he is indispensable to Liverpool as they beat Tottenham",
+      "summary": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+      "publishedAt": "2026-12-20T14:21:53-05:00"
+    },
+    {
+      "id": "b56c77dfa3e00f6b",
+      "sport": "football",
+      "title": "What does new Arsenal head coach Nick Cushing need to fix?",
+      "summary": "After a torrid first half of the season, Arsenal have hired WSL-winning manager Nick Cushing to turn things around. What should be on his to-do list?",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50837544/arsenal-manager-nick-cushing-wsl",
+      "publishedAt": "2026-12-20T11:03:47-05:00"
+    },
+    {
+      "id": "250f68b9503730c7",
+      "sport": "football",
+      "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
+      "summary": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter: They beat the New England Revolution to lift MLS Cup.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
+      "publishedAt": "2026-12-20T09:43:01-05:00"
+    },
+    {
+      "id": "b294a1fa8fb67264",
+      "sport": "football",
+      "title": "How Santiago Espíndola, 18, turned River Plate's season around",
+      "summary": "In danger of missing a second successive Copa Libertadores, River Plate turned to a teenager. Now Santiago Espíndola has Los Millonarios dreaming of continental domination again.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50832861/santiago-espindola-river-plate-copa-libertadores",
+      "publishedAt": "2026-12-20T09:41:45-05:00"
+    },
+    {
+      "id": "438733f9f88140a1",
+      "sport": "football",
+      "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
+      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
+      "publishedAt": "2026-12-20T09:41:17-05:00"
+    },
+    {
+      "id": "9e490b23bccb0278",
+      "sport": "football",
+      "title": "Transfer rumors, news: Real Madrid, Bayern eye Liverpool's Szoboszlai",
+      "summary": "Liverpool midfielder Dominik Szoboszlai is a target for Bayern Munich and Real Madrid. Transfer Talk has the latest.",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "publishedAt": "2026-12-20T09:39:34-05:00"
+    },
+    {
+      "id": "16e5e1384483f5ae",
+      "sport": "football",
+      "title": "The USMNT wanted another big-name coach. Is Roberto Martinez the right pick?",
+      "summary": "After Mauricio Pochettino left for Man United, the sense inside the U.S. Soccer Federation was that they would go for another big name. But will Roberto Martinez prove to be the right choice?",
+      "source": "ESPN Football",
+      "url": "https://www.espn.com/soccer/story/_/id/50819788/usmnt-roberto-martinez-new-manager-reasons",
+      "publishedAt": "2026-12-20T09:38:58-05:00"
     },
     {
       "id": "1e6a0952bc491e3c",
@@ -444,15 +498,6 @@
       "source": "ESPN NBA",
       "url": "https://www.espn.com/nba/story/_/id/50810719/trade-deadline-nuggets-clippers-gordon-cavaliers",
       "publishedAt": "2026-12-19T20:44:37-05:00"
-    },
-    {
-      "id": "7b6b112bfbf31f06",
-      "sport": "football",
-      "title": "Cody Gakpo shows he is indispensable to Liverpool as they beat Tottenham",
-      "summary": "Plenty of teams wanted Cody Gakpo last summer but he remained in Liverpool and showed Saturday just why he's so vital for Andoni Iraola as they defeated a resurgent Spurs.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
-      "publishedAt": "2026-12-19T17:33:53-05:00"
     },
     {
       "id": "56ee123a2cca8ed4",
@@ -482,33 +527,6 @@
       "publishedAt": "2026-12-19T17:27:58-05:00"
     },
     {
-      "id": "250f68b9503730c7",
-      "sport": "football",
-      "title": "Amid relocation threat, Whitecaps win Vancouver an emotional MLS Cup",
-      "summary": "There's no guarantee the Whitecaps will stay in Vancouver, but on Friday, that didn't matter.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50823420/relocation-vancouver-whitecaps-win-mls-cup",
-      "publishedAt": "2026-12-19T16:41:24-05:00"
-    },
-    {
-      "id": "736b3f1ac7169171",
-      "sport": "football",
-      "title": "Transfer rumors, news: Arsenal, Man United eye Watkins after striker's row with teammate",
-      "summary": "Al Hilal striker Ollie Watkins is being considered by Arsenal, Manchester United and Tottenham Hotspur. Transfer Talk has the latest.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50825533/transfer-rumors-news-arsenal-man-united-watkins",
-      "publishedAt": "2026-12-19T07:15:01-05:00"
-    },
-    {
-      "id": "3da83f5676394372",
-      "sport": "football",
-      "title": "ESPN ScoutCenter: Who could Bayern sign to replace the injured Kane?",
-      "summary": "Bayern Munich have struggled without star striker Harry Kane up front, but who could come in to replace him in the short- and long-term?",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50796781/scoutcenter-bayern-striker-transfer-options-harry-kane",
-      "publishedAt": "2026-12-19T05:05:34-05:00"
-    },
-    {
       "id": "39840bdd6a9d0a3b",
       "sport": "nba",
       "title": "Is Luka's historic dominance sustainable? Should the Lakers even want it to be?",
@@ -518,24 +536,6 @@
       "publishedAt": "2026-12-19T00:30:10-05:00"
     },
     {
-      "id": "5bc789e437e2592e",
-      "sport": "football",
-      "title": "Top 50 USMNT players, ranked by club performance: Which Americans end 2026 in form?",
-      "summary": "Who are the 50 best USMNT players as 2026 comes to a close? The No. 1 in our ranking may surprise you!",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50805080/ranked-top-50-usmnt-players-club-form-2026-performance-index",
-      "publishedAt": "2026-12-18T10:14:08-05:00"
-    },
-    {
-      "id": "438733f9f88140a1",
-      "sport": "football",
-      "title": "ESPN FC Women's Rank: The top 50 soccer players in the world",
-      "summary": "With just six months until the Women's World Cup, we rank the world's best players with help from an expert voting panel of renowned coaches, sporting directors and analysts.",
-      "source": "ESPN Football",
-      "url": "https://www.espn.com/soccer/story/_/id/50650340/rank-best-50-women-soccer-players-world-cup-2026",
-      "publishedAt": "2026-12-18T03:50:02-05:00"
-    },
-    {
       "id": "5b1df2ecfd49d1c6",
       "sport": "nba",
       "title": "Inside the NBA's deal with Kawhi Leonard that iced out Steve Ballmer and the Clippers",
@@ -543,15 +543,6 @@
       "source": "ESPN NBA",
       "url": "https://www.espn.com/nba/story/_/id/50789886/kawhi-leonard-investigation-nba-la-clippers-steve-ballmer",
       "publishedAt": "2026-12-17T18:06:41-05:00"
-    },
-    {
-      "id": "d5e0e2ed707903e9",
-      "sport": "nba",
-      "title": "Is Jeff Teague the same coach his players hear on the podcast?",
-      "summary": "The former NBA All-Star has found a second act as a podcast star and high school basketball coach, but how much of his unfiltered on-air personality carries over to the court?",
-      "source": "ESPN NBA",
-      "url": "https://www.espn.com/nba/story/_/id/50800936/jeff-teague-pike-high-school-coach-club-520-podcast",
-      "publishedAt": "2026-12-17T09:33:54-05:00"
     }
   ],
   "communityPosts": [
@@ -566,25 +557,25 @@
       "url": "https://bbs.hupu.com/644793721.html",
       "author": "静易墨",
       "publishedAt": "2026-12-20T08:26:36+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 15,
-      "replyCount": 40,
-      "viewCount": 58748,
+      "replyCount": 42,
+      "viewCount": 64334,
       "topComments": [
         {
           "text": "跟恩比德一样的问题，膝盖弯不下去，直着膝盖拖着腿打球了，只不过恩比德更明显",
-          "score": 235
+          "score": 254
         },
         {
           "text": "掘金现在最勇敢的方式就是立即交易手里能交易的所有筹码包括约基奇穆雷，迅速重建。明显的约胖子是不想在丹佛打球了。你看看人家灰熊，迅速出手迅速重建。当断不断 反受其乱。",
-          "score": 102
+          "score": 114
         },
         {
           "text": "独行侠的事才过去一年多，现在还敢建议球队第一人，那你事业到头了",
-          "score": 48
+          "score": 52
         }
       ],
-      "hotScore": 0.9697
+      "hotScore": 0.9599
     },
     {
       "id": "hupu-644791251",
@@ -597,25 +588,25 @@
       "url": "https://bbs.hupu.com/644791251.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-20T06:02:08+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 50,
-      "replyCount": 358,
-      "viewCount": 223131,
+      "replyCount": 359,
+      "viewCount": 225640,
       "topComments": [
         {
           "text": "上次打是什么时候了",
-          "score": 1728
+          "score": 1737
         },
         {
           "text": "皇杂，复活",
-          "score": 524
+          "score": 526
         },
         {
           "text": "s14和lwx搭档",
-          "score": 435
+          "score": 442
         }
       ],
-      "hotScore": 0.963
+      "hotScore": 0.9532
     },
     {
       "id": "hupu-644783989",
@@ -628,10 +619,10 @@
       "url": "https://bbs.hupu.com/644783989.html",
       "author": "阿诺阿诺阿诺德",
       "publishedAt": "2026-12-20T00:58:09+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 38,
       "replyCount": 137,
-      "viewCount": 57985,
+      "viewCount": 58396,
       "topComments": [
         {
           "text": "现在你罗哥这种球还少吗",
@@ -646,7 +637,7 @@
           "score": 228
         }
       ],
-      "hotScore": 0.9253
+      "hotScore": 0.9155
     },
     {
       "id": "hupu-644783533",
@@ -659,10 +650,10 @@
       "url": "https://bbs.hupu.com/644783533.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-20T00:16:02+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 42,
-      "replyCount": 97,
-      "viewCount": 92685,
+      "replyCount": 98,
+      "viewCount": 93240,
       "topComments": [
         {
           "text": "钱多多这是在干嘛？",
@@ -670,14 +661,14 @@
         },
         {
           "text": "真不调查下赌球嘛？",
-          "score": 399
+          "score": 401
         },
         {
           "text": "买了对方进一球！快结束了实在绷不住了，意甲球员人均赌球",
           "score": 272
         }
       ],
-      "hotScore": 0.9101
+      "hotScore": 0.9003
     },
     {
       "id": "hupu-644778920",
@@ -690,56 +681,25 @@
       "url": "https://bbs.hupu.com/644778920.html",
       "author": "虎扑JR2091447413",
       "publishedAt": "2026-12-19T16:09:12+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 50,
-      "replyCount": 236,
-      "viewCount": 406992,
+      "replyCount": 239,
+      "viewCount": 415786,
       "topComments": [
         {
           "text": "幸好没内战，输赢都要被黏到死，到时候又该说了，夺冠多亏ig把最大的对手geng拦住了",
-          "score": 2436
+          "score": 2457
         },
         {
           "text": "左手真会串呀！",
-          "score": 748
+          "score": 756
         },
         {
           "text": "左手只是想抽顺手一点的陀螺，体面说法而已，不过要是内战FMVP bin就笑纳了",
           "score": 461
         }
       ],
-      "hotScore": 0.906
-    },
-    {
-      "id": "hupu-644787251",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "首尾大战！阿森纳坐镇酋长球场，曼联能否再演客场爆冷？",
-      "excerpt": "北京时间12月21日凌晨00:30，英超第16轮迎来焦点战，阿森纳坐镇酋长球场迎战曼联。 一边是15轮过后积34分、排名榜首的阿森纳，另一边是积11分、并列垫底曼联。上赛季联赛在酋长球场的比赛，曼联曾经以3比2带走胜利，这场比赛依旧具备很高的悬念。 >\" target=\"_blank\" href=\"huputiyu://webview/openencodeurl?fullscreen=1&url=https%3A%2F%2Factivity-static.hupu.com%2",
-      "url": "https://bbs.hupu.com/644787251.html",
-      "author": "虎扑足球",
-      "publishedAt": "2026-12-20T03:33:16+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 33,
-      "replyCount": 126,
-      "viewCount": 38509,
-      "topComments": [
-        {
-          "text": "为什么明明是第一打倒一的碾压局，却我有一种阿森纳要完的即视感",
-          "score": 568
-        },
-        {
-          "text": "你厂不要忘了82的耻辱啊，往死里干，痛打落水狗！！！",
-          "score": 342
-        },
-        {
-          "text": "我受不了了太变态了",
-          "score": 166
-        }
-      ],
-      "hotScore": 0.8903
+      "hotScore": 0.8962
     },
     {
       "id": "hupu-644783722",
@@ -752,10 +712,10 @@
       "url": "https://bbs.hupu.com/644783722.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-20T00:37:02+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 1,
       "replyCount": 6,
-      "viewCount": 481,
+      "viewCount": 504,
       "topComments": [
         {
           "text": "查了下，我那五队是Siegel说过去一年有意，Sidery这周报的询价是骑士热火湖人步行者雷霆，询价是真，抢还谈不上。",
@@ -770,7 +730,7 @@
           "score": 0
         }
       ],
-      "hotScore": 0.8591
+      "hotScore": 0.8654
     },
     {
       "id": "hupu-644794874",
@@ -779,16 +739,47 @@
       "region": "china",
       "board": "虎扑足球话题区",
       "title": "保利尼奥：来广州第三天想走，艾克森带我逛市中心后决定留下",
-      "excerpt": "",
+      "excerpt": "保利尼奥谈到中超经历：刚来广州第三天就想走，艾克森带我去了一趟市中心后，我决定留下 “我刚去的第一周，住在一家离俱乐部训练基地很近的酒店，但那里离市区特别远。到市中心大概要一个小时。所以第一周对我来说挺难熬。 每天就是从酒店去基地，再从基地回酒店，什么也做不了，只能在酒店吃饭。到第三天，我就给经纪人打电话：你还是把我从这儿带走吧。 艾克森跟我说：别急，兄弟，我带你去市中心一家餐厅，之后他带我去了市中心。后来我给经纪人打电话：之前说的话忘了吧，安心待着，一切都很好。 那简直不可",
       "url": "https://bbs.hupu.com/644794874.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-20T09:41:29+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 24,
-      "replyCount": 79,
-      "viewCount": 85977,
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 25,
+      "replyCount": 80,
+      "viewCount": 89561,
+      "topComments": [
+        {
+          "text": "晚上11点，你还能和家人一起从餐厅散步走回家。 我们习以为常的生活在别人看来是有多么难得",
+          "score": 859
+        },
+        {
+          "text": "来这一看又不想走了是吧[奸笑]",
+          "score": 297
+        },
+        {
+          "text": "同佢長隆見面時",
+          "score": 243
+        }
+      ],
+      "hotScore": 0.8607
+    },
+    {
+      "id": "hupu-644787251",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "首尾大战！阿森纳坐镇酋长球场，曼联能否再演客场爆冷？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644787251.html",
+      "author": "虎扑足球",
+      "publishedAt": "2026-12-20T03:33:16+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 21,
+      "replyCount": 126,
+      "viewCount": 38708,
       "topComments": [],
-      "hotScore": 0.8232
+      "hotScore": 0.8332
     },
     {
       "id": "hupu-644785473",
@@ -801,12 +792,12 @@
       "url": "https://bbs.hupu.com/644785473.html",
       "author": "虎扑JR1036144509",
       "publishedAt": "2026-12-20T02:26:22+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 25,
       "replyCount": 72,
-      "viewCount": 7353,
+      "viewCount": 7630,
       "topComments": [],
-      "hotScore": 0.8083
+      "hotScore": 0.8222
     },
     {
       "id": "hupu-644797818",
@@ -819,43 +810,25 @@
       "url": "https://bbs.hupu.com/644797818.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-20T12:22:30+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 42,
-      "replyCount": 165,
-      "viewCount": 142804,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 45,
+      "replyCount": 167,
+      "viewCount": 150401,
       "topComments": [
         {
           "text": "还特意染个黄毛，上次为了打比赛特意染头发的ad我不说是谁，自己体会",
-          "score": 1336
+          "score": 1387
         },
         {
           "text": "二号种子染发16强，这一集我看过",
-          "score": 540
+          "score": 570
         },
         {
           "text": "怎么变成黄毛了",
-          "score": 531
+          "score": 545
         }
       ],
-      "hotScore": 0.7885
-    },
-    {
-      "id": "hupu-644779980",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Knight刚直播谈chovy",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644779980.html",
-      "author": "Chonightv",
-      "publishedAt": "2026-12-19T17:07:45+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 45,
-      "replyCount": 201,
-      "viewCount": 63481,
-      "topComments": [],
-      "hotScore": 0.7772
+      "hotScore": 0.8024
     },
     {
       "id": "hupu-644785970",
@@ -868,10 +841,10 @@
       "url": "https://bbs.hupu.com/644785970.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-20T02:46:12+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 0,
       "replyCount": 2,
-      "viewCount": 306,
+      "viewCount": 327,
       "topComments": [
         {
           "text": "楼主这个区分很关键。领防好的人是让你第一下就难受，逼你提前出球、消耗进攻时间；换防好的人是让你打到最后发现没有错位可打。掘金的问题是约基奇在场时最怕被反复点名，所以他们更需要的是能换防、能协防收尾的侧翼，而不是单纯追防速度快的后卫。交易成不成功别看常规赛数据，看季后赛对方还敢不敢把球交给后卫单打他，敢不敢打、效率掉多少，就是答案。",
@@ -882,61 +855,7 @@
           "score": 0
         }
       ],
-      "hotScore": 0.7762
-    },
-    {
-      "id": "hupu-644781900",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "K皇：Chovy本质高手，选手里没人会说他菜，天赋独一档",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644781900.html",
-      "author": "张电视Zzz",
-      "publishedAt": "2026-12-19T19:41:34+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 47,
-      "replyCount": 156,
-      "viewCount": 306863,
-      "topComments": [],
-      "hotScore": 0.7711
-    },
-    {
-      "id": "hupu-644795112",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Ming的排位情况：目前大师700分，状态看起来还不错",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644795112.html",
-      "author": "虎扑JR2091447413",
-      "publishedAt": "2026-12-20T09:55:57+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 48,
-      "replyCount": 135,
-      "viewCount": 61891,
-      "topComments": [],
-      "hotScore": 0.7607
-    },
-    {
-      "id": "hupu-644781572",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Knight：24年我来BLG就是因为Bin在，我觉得跟他打能夺S冠",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644781572.html",
-      "author": "张电视Zzz",
-      "publishedAt": "2026-12-19T19:10:04+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 38,
-      "replyCount": 202,
-      "viewCount": 303544,
-      "topComments": [],
-      "hotScore": 0.7539
+      "hotScore": 0.7987
     },
     {
       "id": "hupu-644779811",
@@ -949,12 +868,66 @@
       "url": "https://bbs.hupu.com/644779811.html",
       "author": "篮球回忆中心",
       "publishedAt": "2026-12-19T16:59:18+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 0,
       "replyCount": 2,
-      "viewCount": 228,
+      "viewCount": 241,
       "topComments": [],
-      "hotScore": 0.749
+      "hotScore": 0.7715
+    },
+    {
+      "id": "hupu-644795112",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "Ming的排位情况：目前大师700分，状态看起来还不错",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644795112.html",
+      "author": "虎扑JR2091447413",
+      "publishedAt": "2026-12-20T09:55:57+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 48,
+      "replyCount": 137,
+      "viewCount": 64496,
+      "topComments": [],
+      "hotScore": 0.7693
+    },
+    {
+      "id": "hupu-644779980",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "Knight刚直播谈chovy",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644779980.html",
+      "author": "Chonightv",
+      "publishedAt": "2026-12-19T17:07:45+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 45,
+      "replyCount": 201,
+      "viewCount": 63858,
+      "topComments": [],
+      "hotScore": 0.7674
+    },
+    {
+      "id": "hupu-644781900",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "K皇：Chovy本质高手，选手里没人会说他菜，天赋独一档",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644781900.html",
+      "author": "张电视Zzz",
+      "publishedAt": "2026-12-19T19:41:34+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 47,
+      "replyCount": 156,
+      "viewCount": 312869,
+      "topComments": [],
+      "hotScore": 0.7613
     },
     {
       "id": "hupu-644796232",
@@ -967,48 +940,66 @@
       "url": "https://bbs.hupu.com/644796232.html",
       "author": "悉达多的内心世界",
       "publishedAt": "2026-12-20T11:10:23+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 0,
       "replyCount": 1,
-      "viewCount": 146,
+      "viewCount": 178,
       "topComments": [],
-      "hotScore": 0.7217
+      "hotScore": 0.7584
     },
     {
-      "id": "hupu-644783638",
-      "sport": "football",
+      "id": "hupu-644807299",
+      "sport": "nba",
       "platform": "hupu",
       "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "危险动作！马丁挑球后想射门踢中皇社球员面部，被直红罚下",
+      "board": "虎扑篮球场",
+      "title": "我的20季职业生涯结束了，历史地位908分，能排什么水平？",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644783638.html",
-      "author": "阿诺阿诺阿诺德",
-      "publishedAt": "2026-12-20T00:28:07+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 14,
-      "replyCount": 40,
-      "viewCount": 26830,
+      "url": "https://bbs.hupu.com/644807299.html",
+      "author": "虎扑JR1780836098",
+      "publishedAt": "2026-12-20T20:19:02+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 77,
       "topComments": [],
-      "hotScore": 0.7186
+      "hotScore": 0.752
     },
     {
-      "id": "hupu-644783781",
-      "sport": "football",
+      "id": "hupu-644781572",
+      "sport": "lol",
       "platform": "hupu",
       "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "欢迎新成员！波切蒂诺向全队介绍体能女教练西尔维娅-图亚",
+      "board": "虎扑英雄联盟",
+      "title": "Knight：24年我来BLG就是因为Bin在，我觉得跟他打能夺S冠",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644783781.html",
-      "author": "阿诺阿诺阿诺德",
-      "publishedAt": "2026-12-20T00:41:51+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 11,
-      "replyCount": 46,
-      "viewCount": 37203,
+      "url": "https://bbs.hupu.com/644781572.html",
+      "author": "张电视Zzz",
+      "publishedAt": "2026-12-19T19:10:04+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 39,
+      "replyCount": 204,
+      "viewCount": 312381,
       "topComments": [],
-      "hotScore": 0.714
+      "hotScore": 0.7441
+    },
+    {
+      "id": "hupu-644805101",
+      "sport": "nba",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑篮球场",
+      "title": "我的20季职业生涯结束了，历史地位153分，能排什么水平？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644805101.html",
+      "author": "快下课睡觉",
+      "publishedAt": "2026-12-20T17:20:29+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 100,
+      "topComments": [],
+      "hotScore": 0.7437
     },
     {
       "id": "hupu-644795402",
@@ -1021,12 +1012,12 @@
       "url": "https://bbs.hupu.com/644795402.html",
       "author": "虎扑JR0433248583",
       "publishedAt": "2026-12-20T10:15:06+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 253,
+      "viewCount": 283,
       "topComments": [],
-      "hotScore": 0.6803
+      "hotScore": 0.724
     },
     {
       "id": "hupu-644793834",
@@ -1039,66 +1030,30 @@
       "url": "https://bbs.hupu.com/644793834.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-20T08:34:32+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 256,
+      "viewCount": 293,
       "topComments": [],
-      "hotScore": 0.6756
+      "hotScore": 0.7194
     },
     {
-      "id": "hupu-644786478",
-      "sport": "nba",
+      "id": "hupu-644783638",
+      "sport": "football",
       "platform": "hupu",
       "region": "china",
-      "board": "虎扑篮球场",
-      "title": "雄鹿违规被罚首轮，联盟的处罚尺度到底怎么把握？",
+      "board": "虎扑足球话题区",
+      "title": "危险动作！马丁挑球后想射门踢中皇社球员面部，被直红罚下",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644786478.html",
-      "author": "Chowwaitat",
-      "publishedAt": "2026-12-20T03:05:45+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
-      "score": 0,
-      "replyCount": 0,
-      "viewCount": 226,
+      "url": "https://bbs.hupu.com/644783638.html",
+      "author": "阿诺阿诺阿诺德",
+      "publishedAt": "2026-12-20T00:28:07+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 14,
+      "replyCount": 40,
+      "viewCount": 26989,
       "topComments": [],
-      "hotScore": 0.6604
-    },
-    {
-      "id": "hupu-644786461",
-      "sport": "nba",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑篮球场",
-      "title": "场均6分的侧翼为什么五队抢？聊聊季后赛拼图的真实定价",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644786461.html",
-      "author": "Chowwaitat",
-      "publishedAt": "2026-12-20T03:05:10+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
-      "score": 0,
-      "replyCount": 0,
-      "viewCount": 234,
-      "topComments": [],
-      "hotScore": 0.6604
-    },
-    {
-      "id": "hupu-644785315",
-      "sport": "nba",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑篮球场",
-      "title": "碰到掘金这样真打的球队，就躲起来了吗？",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644785315.html",
-      "author": "萌神曼僧鲨",
-      "publishedAt": "2026-12-20T02:18:15+00:00",
-      "collectedAt": "2026-12-20T19:20:59.273579+00:00",
-      "score": 0,
-      "replyCount": 0,
-      "viewCount": 132,
-      "topComments": [],
-      "hotScore": 0.6582
+      "hotScore": 0.7088
     },
     {
       "id": "hupu-644794651",
@@ -1111,12 +1066,84 @@
       "url": "https://bbs.hupu.com/644794651.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-20T09:27:24+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 35,
-      "replyCount": 149,
-      "viewCount": 96070,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 38,
+      "replyCount": 156,
+      "viewCount": 101411,
       "topComments": [],
-      "hotScore": 0.6304
+      "hotScore": 0.7048
+    },
+    {
+      "id": "hupu-644783781",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "欢迎新成员！波切蒂诺向全队介绍体能女教练西尔维娅-图亚",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644783781.html",
+      "author": "阿诺阿诺阿诺德",
+      "publishedAt": "2026-12-20T00:41:51+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 11,
+      "replyCount": 46,
+      "viewCount": 37451,
+      "topComments": [],
+      "hotScore": 0.7042
+    },
+    {
+      "id": "hupu-644786478",
+      "sport": "nba",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑篮球场",
+      "title": "雄鹿违规被罚首轮，联盟的处罚尺度到底怎么把握？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644786478.html",
+      "author": "Chowwaitat",
+      "publishedAt": "2026-12-20T03:05:45+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 241,
+      "topComments": [],
+      "hotScore": 0.7041
+    },
+    {
+      "id": "hupu-644786461",
+      "sport": "nba",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑篮球场",
+      "title": "场均6分的侧翼为什么五队抢？聊聊季后赛拼图的真实定价",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644786461.html",
+      "author": "Chowwaitat",
+      "publishedAt": "2026-12-20T03:05:10+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 244,
+      "topComments": [],
+      "hotScore": 0.7041
+    },
+    {
+      "id": "hupu-644785315",
+      "sport": "nba",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑篮球场",
+      "title": "碰到掘金这样真打的球队，就躲起来了吗？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644785315.html",
+      "author": "萌神曼僧鲨",
+      "publishedAt": "2026-12-20T02:18:15+00:00",
+      "collectedAt": "2026-12-20T22:52:43.134899+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 146,
+      "topComments": [],
+      "hotScore": 0.7019
     },
     {
       "id": "hupu-644783890",
@@ -1129,30 +1156,12 @@
       "url": "https://bbs.hupu.com/644783890.html",
       "author": "阿诺阿诺阿诺德",
       "publishedAt": "2026-12-20T00:50:56+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 8,
-      "replyCount": 24,
-      "viewCount": 12327,
+      "replyCount": 25,
+      "viewCount": 12384,
       "topComments": [],
-      "hotScore": 0.6118
-    },
-    {
-      "id": "hupu-644794958",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "曼联女助教正式亮相，全队喜笑颜开欢迎她的到来",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644794958.html",
-      "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-20T09:46:30+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 8,
-      "replyCount": 18,
-      "viewCount": 13751,
-      "topComments": [],
-      "hotScore": 0.5997
+      "hotScore": 0.602
     },
     {
       "id": "hupu-644791607",
@@ -1165,12 +1174,30 @@
       "url": "https://bbs.hupu.com/644791607.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-20T06:22:12+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 8,
+      "replyCount": 19,
+      "viewCount": 15084,
+      "topComments": [],
+      "hotScore": 0.5805
+    },
+    {
+      "id": "hupu-644794958",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "曼联女助教正式亮相，全队喜笑颜开欢迎她的到来",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644794958.html",
+      "author": "内马尔的妹妹",
+      "publishedAt": "2026-12-20T09:46:30+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 8,
       "replyCount": 18,
-      "viewCount": 14759,
+      "viewCount": 13916,
       "topComments": [],
-      "hotScore": 0.5903
+      "hotScore": 0.5715
     },
     {
       "id": "hupu-644788603",
@@ -1183,48 +1210,12 @@
       "url": "https://bbs.hupu.com/644788603.html",
       "author": "devilseal",
       "publishedAt": "2026-12-20T04:25:35+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 10,
       "replyCount": 17,
-      "viewCount": 6592,
+      "viewCount": 6633,
       "topComments": [],
-      "hotScore": 0.5717
-    },
-    {
-      "id": "hupu-644791461",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "[流言板]再聚首，2021MSI冠军RNG上中下辅四人齐聚WBG",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644791461.html",
-      "author": "虎扑游戏电竞资讯",
-      "publishedAt": "2026-12-20T06:13:23+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 28,
-      "replyCount": 152,
-      "viewCount": 128500,
-      "topComments": [],
-      "hotScore": 0.5451
-    },
-    {
-      "id": "hupu-644792107",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "大牌尽出却表现飘忽，维尔茨带队的利物浦比周中更强吗？",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644792107.html",
-      "author": "写球的牧子",
-      "publishedAt": "2026-12-20T06:51:19+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 6,
-      "replyCount": 32,
-      "viewCount": 9647,
-      "topComments": [],
-      "hotScore": 0.5284
+      "hotScore": 0.5619
     },
     {
       "id": "hupu-644798255",
@@ -1237,12 +1228,48 @@
       "url": "https://bbs.hupu.com/644798255.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-20T12:39:53+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 29,
-      "replyCount": 131,
-      "viewCount": 71753,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 31,
+      "replyCount": 135,
+      "viewCount": 77770,
       "topComments": [],
-      "hotScore": 0.513
+      "hotScore": 0.5269
+    },
+    {
+      "id": "hupu-644792107",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "大牌尽出却表现飘忽，维尔茨带队的利物浦比周中更强吗？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644792107.html",
+      "author": "写球的牧子",
+      "publishedAt": "2026-12-20T06:51:19+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 6,
+      "replyCount": 32,
+      "viewCount": 9853,
+      "topComments": [],
+      "hotScore": 0.5186
+    },
+    {
+      "id": "hupu-644791461",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "[流言板]再聚首，2021MSI冠军RNG上中下辅四人齐聚WBG",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644791461.html",
+      "author": "虎扑游戏电竞资讯",
+      "publishedAt": "2026-12-20T06:13:23+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 28,
+      "replyCount": 155,
+      "viewCount": 132584,
+      "topComments": [],
+      "hotScore": 0.5169
     },
     {
       "id": "hupu-644790394",
@@ -1255,12 +1282,12 @@
       "url": "https://bbs.hupu.com/644790394.html",
       "author": "eyesonball",
       "publishedAt": "2026-12-20T05:22:36+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 36,
-      "replyCount": 88,
-      "viewCount": 65589,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 35,
+      "replyCount": 93,
+      "viewCount": 68554,
       "topComments": [],
-      "hotScore": 0.4954
+      "hotScore": 0.4803
     },
     {
       "id": "hupu-644794274",
@@ -1273,12 +1300,12 @@
       "url": "https://bbs.hupu.com/644794274.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-20T09:02:39+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 37,
-      "replyCount": 81,
-      "viewCount": 39733,
+      "replyCount": 83,
+      "viewCount": 40715,
       "topComments": [],
-      "hotScore": 0.4924
+      "hotScore": 0.4774
     },
     {
       "id": "hupu-644791857",
@@ -1291,12 +1318,12 @@
       "url": "https://bbs.hupu.com/644791857.html",
       "author": "龙珠直播别以为你稳了",
       "publishedAt": "2026-12-20T06:36:16+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 7,
       "replyCount": 17,
-      "viewCount": 2138,
+      "viewCount": 2285,
       "topComments": [],
-      "hotScore": 0.483
+      "hotScore": 0.4732
     },
     {
       "id": "hupu-644788530",
@@ -1309,12 +1336,12 @@
       "url": "https://bbs.hupu.com/644788530.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-20T04:21:53+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 26,
-      "replyCount": 136,
-      "viewCount": 106743,
+      "replyCount": 137,
+      "viewCount": 108123,
       "topComments": [],
-      "hotScore": 0.4557
+      "hotScore": 0.4459
     },
     {
       "id": "hupu-644792397",
@@ -1327,12 +1354,12 @@
       "url": "https://bbs.hupu.com/644792397.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-20T07:09:43+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 7,
-      "replyCount": 15,
-      "viewCount": 12583,
+      "replyCount": 16,
+      "viewCount": 12743,
       "topComments": [],
-      "hotScore": 0.4293
+      "hotScore": 0.4195
     },
     {
       "id": "hupu-644781308",
@@ -1345,12 +1372,12 @@
       "url": "https://bbs.hupu.com/644781308.html",
       "author": "我这波进点你好好学",
       "publishedAt": "2026-12-19T18:47:15+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 32,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 33,
       "replyCount": 83,
-      "viewCount": 300396,
+      "viewCount": 303162,
       "topComments": [],
-      "hotScore": 0.4002
+      "hotScore": 0.3904
     },
     {
       "id": "hupu-644781597",
@@ -1363,12 +1390,12 @@
       "url": "https://bbs.hupu.com/644781597.html",
       "author": "追风乱语12517",
       "publishedAt": "2026-12-19T19:11:42+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 27,
-      "replyCount": 109,
-      "viewCount": 369656,
+      "replyCount": 110,
+      "viewCount": 374487,
       "topComments": [],
-      "hotScore": 0.3987
+      "hotScore": 0.3889
     },
     {
       "id": "hupu-644783740",
@@ -1381,30 +1408,12 @@
       "url": "https://bbs.hupu.com/644783740.html",
       "author": "虎扑JR1519110876",
       "publishedAt": "2026-12-20T00:38:21+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 5,
       "replyCount": 17,
-      "viewCount": 2361,
+      "viewCount": 2420,
       "topComments": [],
-      "hotScore": 0.3954
-    },
-    {
-      "id": "hupu-644781609",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Knight：刚打职业输给Godv的时候，被喷了几万条",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644781609.html",
-      "author": "明日香在和我对线",
-      "publishedAt": "2026-12-19T19:13:10+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 26,
-      "replyCount": 104,
-      "viewCount": 245047,
-      "topComments": [],
-      "hotScore": 0.3566
+      "hotScore": 0.3856
     },
     {
       "id": "hupu-644791840",
@@ -1417,48 +1426,12 @@
       "url": "https://bbs.hupu.com/644791840.html",
       "author": "浙江中超夺冠就改名",
       "publishedAt": "2026-12-20T06:35:22+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 2,
       "replyCount": 22,
-      "viewCount": 356,
+      "viewCount": 384,
       "topComments": [],
-      "hotScore": 0.3488
-    },
-    {
-      "id": "hupu-644788712",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Viper：今年本来没想到能夺冠，觉得自己运气特别好",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644788712.html",
-      "author": "虎扑游戏电竞资讯",
-      "publishedAt": "2026-12-20T04:31:17+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 30,
-      "replyCount": 79,
-      "viewCount": 69271,
-      "topComments": [],
-      "hotScore": 0.3483
-    },
-    {
-      "id": "hupu-644783809",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "哈兰德最新庆祝动作，破门后直接“原地躺平",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644783809.html",
-      "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-20T00:44:42+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 5,
-      "replyCount": 12,
-      "viewCount": 13598,
-      "topComments": [],
-      "hotScore": 0.3036
+      "hotScore": 0.339
     },
     {
       "id": "hupu-644791678",
@@ -1471,12 +1444,30 @@
       "url": "https://bbs.hupu.com/644791678.html",
       "author": "浙江中超夺冠就改名",
       "publishedAt": "2026-12-20T06:26:55+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
-      "score": 4,
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 5,
       "replyCount": 14,
-      "viewCount": 717,
+      "viewCount": 826,
       "topComments": [],
-      "hotScore": 0.2905
+      "hotScore": 0.328
+    },
+    {
+      "id": "hupu-644788712",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "Viper：今年本来没想到能夺冠，觉得自己运气特别好",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644788712.html",
+      "author": "虎扑游戏电竞资讯",
+      "publishedAt": "2026-12-20T04:31:17+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 30,
+      "replyCount": 79,
+      "viewCount": 70103,
+      "topComments": [],
+      "hotScore": 0.3148
     },
     {
       "id": "hupu-644782206",
@@ -1489,12 +1480,48 @@
       "url": "https://bbs.hupu.com/644782206.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-19T20:25:04+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
-      "score": 24,
-      "replyCount": 91,
-      "viewCount": 201029,
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 26,
+      "replyCount": 93,
+      "viewCount": 205220,
       "topComments": [],
-      "hotScore": 0.2758
+      "hotScore": 0.3133
+    },
+    {
+      "id": "hupu-644781609",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "Knight：刚打职业输给Godv的时候，被喷了几万条",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644781609.html",
+      "author": "明日香在和我对线",
+      "publishedAt": "2026-12-19T19:13:10+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
+      "score": 25,
+      "replyCount": 108,
+      "viewCount": 249467,
+      "topComments": [],
+      "hotScore": 0.2995
+    },
+    {
+      "id": "hupu-644783809",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "哈兰德最新庆祝动作，破门后直接“原地躺平",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644783809.html",
+      "author": "内马尔的妹妹",
+      "publishedAt": "2026-12-20T00:44:42+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
+      "score": 5,
+      "replyCount": 12,
+      "viewCount": 13630,
+      "topComments": [],
+      "hotScore": 0.2938
     },
     {
       "id": "hupu-644791591",
@@ -1507,12 +1534,12 @@
       "url": "https://bbs.hupu.com/644791591.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-20T06:21:19+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 4,
       "replyCount": 12,
-      "viewCount": 4042,
+      "viewCount": 4074,
       "topComments": [],
-      "hotScore": 0.2718
+      "hotScore": 0.2383
     },
     {
       "id": "hupu-644782189",
@@ -1525,12 +1552,12 @@
       "url": "https://bbs.hupu.com/644782189.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-19T20:22:50+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 20,
       "replyCount": 94,
-      "viewCount": 184250,
+      "viewCount": 187390,
       "topComments": [],
-      "hotScore": 0.2467
+      "hotScore": 0.2369
     },
     {
       "id": "hupu-644793251",
@@ -1543,12 +1570,12 @@
       "url": "https://bbs.hupu.com/644793251.html",
       "author": "叫我奥特曼就行",
       "publishedAt": "2026-12-20T07:58:57+00:00",
-      "collectedAt": "2026-12-20T19:21:02.533330+00:00",
+      "collectedAt": "2026-12-20T22:52:46.452010+00:00",
       "score": 4,
       "replyCount": 11,
-      "viewCount": 2800,
+      "viewCount": 3069,
       "topComments": [],
-      "hotScore": 0.2395
+      "hotScore": 0.206
     },
     {
       "id": "hupu-644781247",
@@ -1561,12 +1588,12 @@
       "url": "https://bbs.hupu.com/644781247.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-19T18:42:23+00:00",
-      "collectedAt": "2026-12-20T19:21:06.367871+00:00",
+      "collectedAt": "2026-12-20T22:52:49.789903+00:00",
       "score": 22,
       "replyCount": 80,
-      "viewCount": 295209,
+      "viewCount": 297672,
       "topComments": [],
-      "hotScore": 0.1736
+      "hotScore": 0.1638
     }
   ]
 }
