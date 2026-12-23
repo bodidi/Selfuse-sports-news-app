@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T21:29:50.469360+00:00",
+  "updatedAt": "2026-12-23T01:47:35.623986+00:00",
   "matches": [
     {
       "id": "lol-115548681803406333",
@@ -593,25 +593,25 @@
       "url": "https://bbs.hupu.com/644849688.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T12:16:52+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 653,
-      "viewCount": 579208,
+      "replyCount": 683,
+      "viewCount": 670942,
       "topComments": [
         {
           "text": "我靠，直接签了三年啊，这波是属于大投资了，希望能培养好吧。",
-          "score": 2705
+          "score": 2923
         },
         {
           "text": "三年…？",
-          "score": 1266
+          "score": 1375
         },
         {
           "text": "三年低薪年轻AD，和peyz一样了，这也要镜像吗",
-          "score": 867
+          "score": 949
         }
       ],
-      "hotScore": 0.9744
+      "hotScore": 0.9625
     },
     {
       "id": "hupu-644848012",
@@ -624,12 +624,30 @@
       "url": "https://bbs.hupu.com/644848012.html",
       "author": "悉达多的内心世界",
       "publishedAt": "2026-12-22T10:33:35+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 1,
-      "viewCount": 317,
+      "viewCount": 378,
       "topComments": [],
-      "hotScore": 0.9696
+      "hotScore": 0.9577
+    },
+    {
+      "id": "hupu-644853892",
+      "sport": "nba",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑篮球场",
+      "title": "35分之后再轰40分！布克连续爆发，太阳五连胜，这次真的要冲了？",
+      "excerpt": "如果说上一场的35分只是状态回暖，那么这一场的40分，就足以让人重新审视菲尼克斯太阳。 北京时间12月22日，太阳客场挑战明尼苏达森林狼。面对实力不俗的对手，太阳一度在第四节陷入被动，最后时刻甚至落后7分。 但比赛还没有结束。 德文·布克站了出来。 全场拿下40分、7次助攻，布克带领太阳在最后阶段打出一波17比4的攻势，最终以119比113逆转森林狼，豪取五连胜。 上一场35分，这一场40分。 连续两场高分输出，太阳似乎正在迎来本赛季最令人期待的一段时间。 一、从35分到40",
+      "url": "https://bbs.hupu.com/644853892.html",
+      "author": "虎扑JR1269948697",
+      "publishedAt": "2026-12-22T16:21:09+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
+      "score": 0,
+      "replyCount": 0,
+      "viewCount": 740,
+      "topComments": [],
+      "hotScore": 0.9554
     },
     {
       "id": "hupu-644845276",
@@ -642,25 +660,25 @@
       "url": "https://bbs.hupu.com/644845276.html",
       "author": "赛场小助手",
       "publishedAt": "2026-12-22T07:44:02+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
       "score": 50,
-      "replyCount": 234,
-      "viewCount": 110271,
+      "replyCount": 248,
+      "viewCount": 121373,
       "topComments": [
         {
           "text": "别说跟着遭殃了，就裁判这个力度，曼联就不可能降级",
-          "score": 1172
+          "score": 1255
         },
         {
           "text": "英冠曼市德比的卖点不好吗，不热吗，不爆吗",
-          "score": 469
+          "score": 508
         },
         {
           "text": "越到后面足总越会死保，我抬不会降级的",
-          "score": 432
+          "score": 479
         }
       ],
-      "hotScore": 0.9618
+      "hotScore": 0.9499
     },
     {
       "id": "hupu-644851566",
@@ -673,12 +691,12 @@
       "url": "https://bbs.hupu.com/644851566.html",
       "author": "网住梦的翅膀",
       "publishedAt": "2026-12-22T13:55:11+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 516,
+      "viewCount": 628,
       "topComments": [],
-      "hotScore": 0.9605
+      "hotScore": 0.9486
     },
     {
       "id": "hupu-644850258",
@@ -687,16 +705,16 @@
       "region": "china",
       "board": "虎扑篮球场",
       "title": "我的骑士阵容",
-      "excerpt": "2003 年接手骑士之后，我把阵容摆成了这样：比卢普斯、琼斯、詹姆斯、邓肯、姚明、迈尔斯、皮蓬、米姆、布朗、亨特。 2003–04，目前 16 胜 / 28 场。要是你来当经理，第一笔交易会补哪一号位？ #穿越2003·我在骑士当经理#",
+      "excerpt": "",
       "url": "https://bbs.hupu.com/644850258.html",
       "author": "我取个拉稀的昵称吧",
       "publishedAt": "2026-12-22T12:47:49+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 274,
+      "viewCount": 328,
       "topComments": [],
-      "hotScore": 0.9574
+      "hotScore": 0.9455
     },
     {
       "id": "hupu-644850175",
@@ -709,12 +727,12 @@
       "url": "https://bbs.hupu.com/644850175.html",
       "author": "虎扑JR0794027227",
       "publishedAt": "2026-12-22T12:42:24+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 558,
+      "viewCount": 615,
       "topComments": [],
-      "hotScore": 0.9572
+      "hotScore": 0.9452
     },
     {
       "id": "hupu-644847310",
@@ -727,12 +745,12 @@
       "url": "https://bbs.hupu.com/644847310.html",
       "author": "虎扑JR1229797616",
       "publishedAt": "2026-12-22T09:48:10+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 568,
+      "viewCount": 594,
       "topComments": [],
-      "hotScore": 0.9491
+      "hotScore": 0.9372
     },
     {
       "id": "hupu-644847168",
@@ -745,12 +763,12 @@
       "url": "https://bbs.hupu.com/644847168.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-22T09:38:34+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 125,
+      "viewCount": 137,
       "topComments": [],
-      "hotScore": 0.9487
+      "hotScore": 0.9367
     },
     {
       "id": "hupu-644846151",
@@ -763,12 +781,12 @@
       "url": "https://bbs.hupu.com/644846151.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-22T08:36:56+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 148,
+      "viewCount": 167,
       "topComments": [],
-      "hotScore": 0.9458
+      "hotScore": 0.9339
     },
     {
       "id": "hupu-644845448",
@@ -781,25 +799,25 @@
       "url": "https://bbs.hupu.com/644845448.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T07:53:13+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 501,
-      "viewCount": 277792,
+      "replyCount": 503,
+      "viewCount": 292036,
       "topComments": [
         {
           "text": "签约选手怎么办",
-          "score": 1883
+          "score": 1979
         },
         {
           "text": "自由选手了 lck没好队伍了 lpl都打包签过来",
-          "score": 1483
+          "score": 1558
         },
         {
           "text": "工贼许不群害惨了dk那几个人，自己当工贼还想办法靠情怀留其他人",
-          "score": 1273
+          "score": 1325
         }
       ],
-      "hotScore": 0.9438
+      "hotScore": 0.9319
     },
     {
       "id": "hupu-644845388",
@@ -812,12 +830,12 @@
       "url": "https://bbs.hupu.com/644845388.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-22T07:49:42+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 183,
+      "viewCount": 194,
       "topComments": [],
-      "hotScore": 0.9436
+      "hotScore": 0.9317
     },
     {
       "id": "hupu-644845185",
@@ -830,12 +848,12 @@
       "url": "https://bbs.hupu.com/644845185.html",
       "author": "虎扑JR0482924158",
       "publishedAt": "2026-12-22T07:38:15+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 171,
+      "viewCount": 185,
       "topComments": [],
-      "hotScore": 0.9431
+      "hotScore": 0.9312
     },
     {
       "id": "hupu-644844873",
@@ -848,12 +866,12 @@
       "url": "https://bbs.hupu.com/644844873.html",
       "author": "虎扑JR1972546146",
       "publishedAt": "2026-12-22T07:18:55+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
       "viewCount": 2,
       "topComments": [],
-      "hotScore": 0.9422
+      "hotScore": 0.9303
     },
     {
       "id": "hupu-644844423",
@@ -866,12 +884,12 @@
       "url": "https://bbs.hupu.com/644844423.html",
       "author": "虎扑JR0397063409",
       "publishedAt": "2026-12-22T06:55:07+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 221,
+      "viewCount": 237,
       "topComments": [],
-      "hotScore": 0.9411
+      "hotScore": 0.9292
     },
     {
       "id": "hupu-644844346",
@@ -884,12 +902,12 @@
       "url": "https://bbs.hupu.com/644844346.html",
       "author": "虎扑JR0397063409",
       "publishedAt": "2026-12-22T06:51:24+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 934,
+      "viewCount": 1007,
       "topComments": [],
-      "hotScore": 0.9409
+      "hotScore": 0.929
     },
     {
       "id": "hupu-644844238",
@@ -902,12 +920,12 @@
       "url": "https://bbs.hupu.com/644844238.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-22T06:46:52+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 201,
+      "viewCount": 219,
       "topComments": [],
-      "hotScore": 0.9407
+      "hotScore": 0.9288
     },
     {
       "id": "hupu-644849929",
@@ -920,43 +938,25 @@
       "url": "https://bbs.hupu.com/644849929.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T12:29:05+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 372,
-      "viewCount": 182616,
+      "replyCount": 384,
+      "viewCount": 211987,
       "topComments": [
         {
           "text": "大丹要狠狠调教大菠萝了",
-          "score": 1729
+          "score": 1906
         },
         {
           "text": "我靠 这个也两年啊？blg厉害! /quality/70/ignore-error/1?x-oss-process=image/resize,w_800/format,webp\"/>",
-          "score": 1724
+          "score": 1845
         },
         {
           "text": "万一diable接班k皇，blg又可以靠bin和diable再吸引一个好中单啊",
-          "score": 822
+          "score": 938
         }
       ],
-      "hotScore": 0.9381
-    },
-    {
-      "id": "hupu-644837392",
-      "sport": "nba",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑篮球场",
-      "title": "罗威无对抗伤退，负荷管理还有意义吗",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644837392.html",
-      "author": "半场缺个人喊我",
-      "publishedAt": "2026-12-22T02:48:23+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
-      "score": 0,
-      "replyCount": 0,
-      "viewCount": 250,
-      "topComments": [],
-      "hotScore": 0.9297
+      "hotScore": 0.9262
     },
     {
       "id": "hupu-644835460",
@@ -969,12 +969,12 @@
       "url": "https://bbs.hupu.com/644835460.html",
       "author": "氧气是个地铁",
       "publishedAt": "2026-12-22T02:03:32+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 529,
+      "viewCount": 548,
       "topComments": [],
-      "hotScore": 0.9276
+      "hotScore": 0.9157
     },
     {
       "id": "hupu-644834518",
@@ -987,12 +987,12 @@
       "url": "https://bbs.hupu.com/644834518.html",
       "author": "半场缺个人喊我",
       "publishedAt": "2026-12-22T01:34:22+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 167,
+      "viewCount": 180,
       "topComments": [],
-      "hotScore": 0.9263
+      "hotScore": 0.9143
     },
     {
       "id": "hupu-644834200",
@@ -1005,12 +1005,12 @@
       "url": "https://bbs.hupu.com/644834200.html",
       "author": "Chowwaitat",
       "publishedAt": "2026-12-22T01:20:40+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 176,
+      "viewCount": 188,
       "topComments": [],
-      "hotScore": 0.9256
+      "hotScore": 0.9137
     },
     {
       "id": "hupu-644850573",
@@ -1023,12 +1023,12 @@
       "url": "https://bbs.hupu.com/644850573.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T13:03:37+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 313,
-      "viewCount": 160532,
+      "replyCount": 330,
+      "viewCount": 183032,
       "topComments": [],
-      "hotScore": 0.9213
+      "hotScore": 0.9094
     },
     {
       "id": "hupu-644831574",
@@ -1041,43 +1041,12 @@
       "url": "https://bbs.hupu.com/644831574.html",
       "author": "虎扑JR1896036770",
       "publishedAt": "2026-12-21T20:25:51+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
       "viewCount": 119,
       "topComments": [],
-      "hotScore": 0.912
-    },
-    {
-      "id": "hupu-644835776",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "维拉球迷唱歌嘲讽大马丁：这是墓地吗？见钱眼开、世界第一",
-      "excerpt": "来源 ：Weibo",
-      "url": "https://bbs.hupu.com/644835776.html",
-      "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-22T02:13:43+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 20,
-      "replyCount": 85,
-      "viewCount": 26177,
-      "topComments": [
-        {
-          "text": "你这不找茬吗",
-          "score": 212
-        },
-        {
-          "text": "维拉买了新一门大马丁离开也没什么问题吧，而且维拉因为财政问题一直以来都想卖掉大马丁甩掉他的高薪包袱",
-          "score": 183
-        },
-        {
-          "text": "大马丁不是和平离开？维拉为了财政，卖他卖了几年了，要说吃相难看，炮轰曼联和罗八条天下第一",
-          "score": 149
-        }
-      ],
-      "hotScore": 0.9044
+      "hotScore": 0.9
     },
     {
       "id": "hupu-644830538",
@@ -1090,12 +1059,12 @@
       "url": "https://bbs.hupu.com/644830538.html",
       "author": "虎扑JR1292318974",
       "publishedAt": "2026-12-21T17:35:12+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 208,
+      "viewCount": 221,
       "topComments": [],
-      "hotScore": 0.9041
+      "hotScore": 0.8921
     },
     {
       "id": "hupu-644829970",
@@ -1108,12 +1077,43 @@
       "url": "https://bbs.hupu.com/644829970.html",
       "author": "虎扑JR1267339866",
       "publishedAt": "2026-12-21T16:58:21+00:00",
-      "collectedAt": "2026-12-22T21:29:19.769225+00:00",
+      "collectedAt": "2026-12-23T01:47:04.850564+00:00",
       "score": 0,
       "replyCount": 0,
-      "viewCount": 338,
+      "viewCount": 351,
       "topComments": [],
-      "hotScore": 0.9024
+      "hotScore": 0.8904
+    },
+    {
+      "id": "hupu-644851501",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "说C罗不如克鲁伊夫的远古吹太搞笑了",
+      "excerpt": "除了某特殊群体，智商正常的人不可能觉得c罗不如克鲁伊夫. c罗5金球，克鲁伊夫3金球.c罗5欧冠，克鲁伊夫3欧冠.c罗4座欧洲金靴，克鲁伊夫0.c罗国家队1欧洲杯2欧联杯，克鲁伊夫0.正式比赛总进球c罗990，克鲁伊夫433，c罗领先超过500球. 足球历史地位是全维度硬荣誉，巅峰统治力和生涯总产出.c罗比克鲁伊夫多2个金球奖，2个欧冠，4个欧洲金靴，3个国家对冠军和500个进球. 这一片山一样的硬荣誉差距，只有特殊群体眼里不如一个7场制赛事的亚军",
+      "url": "https://bbs.hupu.com/644851501.html",
+      "author": "zhc2018",
+      "publishedAt": "2026-12-22T13:51:52+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 27,
+      "replyCount": 49,
+      "viewCount": 2814,
+      "topComments": [
+        {
+          "text": "怎么不说联赛了？C罗穿越到克鲁伊夫时代按照欧冠赛制只能拿两个欧冠",
+          "score": 43
+        },
+        {
+          "text": "都博斯曼法案了，那我可以说没有博斯曼法案的帮助，C罗在曼联西甲根本拿不到任何奖杯。别再离谱了，你要想比较不可能只比数字的",
+          "score": 32
+        },
+        {
+          "text": "你用的是哪家ai，上下文一长就读取不了了是吧？按照克鲁伊夫时期的标准，C罗就是只能拿两个欧冠，有什么问题吗？C罗一共五个联赛冠军，所以能够参加的就只有07，08，09，12，17，19的欧冠。因为他07拿欧冠了，所以08可以直通欧冠。因为14没有联赛也没有欧冠，所以15欧冠按照克鲁伊夫标准就不存在。因为15没有联赛也没有欧冠，所以16也不存在。是你首先拿C罗标准套克鲁伊夫的，那我说C罗按照克鲁伊夫标准，也只有两个欧冠有啥错吗？ 看不懂你",
+          "score": 26
+        }
+      ],
+      "hotScore": 0.8879
     },
     {
       "id": "hupu-644846590",
@@ -1126,61 +1126,43 @@
       "url": "https://bbs.hupu.com/644846590.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T09:02:38+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 265,
-      "viewCount": 85290,
+      "replyCount": 269,
+      "viewCount": 92326,
       "topComments": [],
-      "hotScore": 0.8917
+      "hotScore": 0.8798
     },
     {
-      "id": "hupu-644835597",
+      "id": "hupu-644835776",
       "sport": "football",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑足球话题区",
-      "title": "阿隆索谈输给维拉：尝试所有办法，今天就是一个球都进不了",
-      "excerpt": "阿隆索谈球队0-2不敌维拉：尝试了所有办法，今天就是一个球都进不了 “上半场其实没太多事情发生，我们丢球后试图掌控比赛，一度很接近破门，又被第二个球惩罚。但下半场还有大把时间，对手被罚下一人后，我们看到了希望。 “上半场其实没太多事情发生，我们丢球后试图掌控比赛，一度很接近破门，又被第二个球惩罚。但下半场还有大把时间，对手被罚下一人后，我们看到了希望。 我们尝试了所有可能的办法，但今天就是注定进不了那第一个球，那本可以给我们逆转所需的动力。 我们一直努力到最后，但今天差了精准",
-      "url": "https://bbs.hupu.com/644835597.html",
+      "title": "维拉球迷唱歌嘲讽大马丁：这是墓地吗？见钱眼开、世界第一",
+      "excerpt": "来源 ：Weibo",
+      "url": "https://bbs.hupu.com/644835776.html",
       "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-22T02:08:03+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 18,
-      "replyCount": 55,
-      "viewCount": 15656,
+      "publishedAt": "2026-12-22T02:13:43+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 24,
+      "replyCount": 85,
+      "viewCount": 26575,
       "topComments": [
         {
-          "text": "？？？3个英超冠军叫过的不好 那其他教练叫活在地狱吗？作为利物浦球迷当年曼联开了木鸟做的太正确了 MD差点就让他复兴了",
-          "score": 59
+          "text": "你这不找茬吗",
+          "score": 212
         },
         {
-          "text": "皇马两位前任主帅都在英超过得不好",
-          "score": 36
+          "text": "维拉买了新一门大马丁离开也没什么问题吧，而且维拉因为财政问题一直以来都想卖掉大马丁甩掉他的高薪包袱",
+          "score": 187
         },
         {
-          "text": "切尔西二进宫拿没拿英超 有些教练呆几年不见得一个呢 曼联没内鬼吗？马夏尔博格巴在哪高就呢！热刺崩盘不是决赛前炒教练加上比利时玄冥二老都老的跑不动直接给补个英冠后卫如果你说的是这些那你对，你是最懂球的太棒了！如果想当黑子去蓝白区多看看学学技术差成这样别出来丢人现眼",
-          "score": 29
+          "text": "大马丁不是和平离开？维拉为了财政，卖他卖了几年了，要说吃相难看，炮轰曼联和罗八条天下第一",
+          "score": 151
         }
       ],
-      "hotScore": 0.862
-    },
-    {
-      "id": "hupu-644851501",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "说C罗不如克鲁伊夫的远古吹太搞笑了",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644851501.html",
-      "author": "zhc2018",
-      "publishedAt": "2026-12-22T13:51:52+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 15,
-      "replyCount": 29,
-      "viewCount": 1327,
-      "topComments": [],
-      "hotScore": 0.8525
+      "hotScore": 0.8688
     },
     {
       "id": "hupu-644850300",
@@ -1193,48 +1175,30 @@
       "url": "https://bbs.hupu.com/644850300.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-22T12:50:25+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 50,
-      "replyCount": 177,
-      "viewCount": 87229,
+      "replyCount": 203,
+      "viewCount": 117870,
       "topComments": [],
-      "hotScore": 0.8286
+      "hotScore": 0.8535
     },
     {
-      "id": "hupu-644829698",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Viper：AP下路战术核心是上辅；BLG上中辅擅长英雄实在太多",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644829698.html",
-      "author": "虎扑游戏电竞资讯",
-      "publishedAt": "2026-12-21T16:45:50+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 50,
-      "replyCount": 229,
-      "viewCount": 142554,
-      "topComments": [],
-      "hotScore": 0.8281
-    },
-    {
-      "id": "hupu-644834960",
+      "id": "hupu-644835597",
       "sport": "football",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑足球话题区",
-      "title": "维拉球迷在斯坦福桥唱歌嘲讽旧将大马丁：去墓地，2-0",
+      "title": "阿隆索谈输给维拉：尝试所有办法，今天就是一个球都进不了",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644834960.html",
-      "author": "阿诺阿诺阿诺德",
-      "publishedAt": "2026-12-22T01:50:14+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 8,
-      "replyCount": 14,
-      "viewCount": 5627,
+      "url": "https://bbs.hupu.com/644835597.html",
+      "author": "内马尔的妹妹",
+      "publishedAt": "2026-12-22T02:08:03+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 18,
+      "replyCount": 57,
+      "viewCount": 16552,
       "topComments": [],
-      "hotScore": 0.777
+      "hotScore": 0.8264
     },
     {
       "id": "hupu-644847790",
@@ -1247,30 +1211,30 @@
       "url": "https://bbs.hupu.com/644847790.html",
       "author": "只粉有硬实力的",
       "publishedAt": "2026-12-22T10:19:53+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
       "score": 8,
-      "replyCount": 12,
-      "viewCount": 667,
+      "replyCount": 15,
+      "viewCount": 977,
       "topComments": [],
-      "hotScore": 0.7453
+      "hotScore": 0.7886
     },
     {
-      "id": "hupu-644842827",
+      "id": "hupu-644834960",
       "sport": "football",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑足球话题区",
-      "title": "埃弗拉谈B费：我不喜欢他的气场，他当队长帮不了球队",
+      "title": "维拉球迷在斯坦福桥唱歌嘲讽旧将大马丁：去墓地，2-0",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644842827.html",
-      "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-22T05:38:45+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 7,
-      "replyCount": 13,
-      "viewCount": 5465,
+      "url": "https://bbs.hupu.com/644834960.html",
+      "author": "阿诺阿诺阿诺德",
+      "publishedAt": "2026-12-22T01:50:14+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 8,
+      "replyCount": 14,
+      "viewCount": 5701,
       "topComments": [],
-      "hotScore": 0.7218
+      "hotScore": 0.7466
     },
     {
       "id": "hupu-644843927",
@@ -1283,30 +1247,48 @@
       "url": "https://bbs.hupu.com/644843927.html",
       "author": "C罗和詹姆斯是我们的青春",
       "publishedAt": "2026-12-22T06:33:20+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 7,
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 8,
       "replyCount": 12,
-      "viewCount": 1733,
+      "viewCount": 2033,
       "topComments": [],
-      "hotScore": 0.6875
+      "hotScore": 0.7045
     },
     {
-      "id": "hupu-644833289",
+      "id": "hupu-644849756",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "Baolan开通泡泡每月30元，LPL或将开启大营业时代",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644849756.html",
+      "author": "黑心波比",
+      "publishedAt": "2026-12-22T12:20:31+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 48,
+      "replyCount": 172,
+      "viewCount": 150447,
+      "topComments": [],
+      "hotScore": 0.6732
+    },
+    {
+      "id": "hupu-644842827",
       "sport": "football",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑足球话题区",
-      "title": "范佩西夫妇在看台上目睹儿子染红，夫妻俩面色铁青",
+      "title": "埃弗拉谈B费：我不喜欢他的气场，他当队长帮不了球队",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644833289.html",
+      "url": "https://bbs.hupu.com/644842827.html",
       "author": "内马尔的妹妹",
-      "publishedAt": "2026-12-22T00:42:13+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 6,
+      "publishedAt": "2026-12-22T05:38:45+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 7,
       "replyCount": 13,
-      "viewCount": 13614,
+      "viewCount": 5869,
       "topComments": [],
-      "hotScore": 0.6607
+      "hotScore": 0.6677
     },
     {
       "id": "hupu-644848481",
@@ -1319,12 +1301,12 @@
       "url": "https://bbs.hupu.com/644848481.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T11:03:40+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 29,
-      "replyCount": 192,
-      "viewCount": 141404,
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 30,
+      "replyCount": 201,
+      "viewCount": 157929,
       "topComments": [],
-      "hotScore": 0.6526
+      "hotScore": 0.6407
     },
     {
       "id": "hupu-644845850",
@@ -1337,12 +1319,30 @@
       "url": "https://bbs.hupu.com/644845850.html",
       "author": "百世经纶俏如来",
       "publishedAt": "2026-12-22T08:18:21+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 35,
-      "replyCount": 148,
-      "viewCount": 43528,
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 38,
+      "replyCount": 163,
+      "viewCount": 51660,
       "topComments": [],
-      "hotScore": 0.6318
+      "hotScore": 0.6199
+    },
+    {
+      "id": "hupu-644833289",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "范佩西夫妇在看台上目睹儿子染红，夫妻俩面色铁青",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644833289.html",
+      "author": "内马尔的妹妹",
+      "publishedAt": "2026-12-22T00:42:13+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 5,
+      "replyCount": 13,
+      "viewCount": 13754,
+      "topComments": [],
+      "hotScore": 0.6066
     },
     {
       "id": "hupu-644841371",
@@ -1355,12 +1355,12 @@
       "url": "https://bbs.hupu.com/644841371.html",
       "author": "liuyu1983320",
       "publishedAt": "2026-12-22T04:44:38+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
       "score": 6,
       "replyCount": 11,
-      "viewCount": 1714,
+      "viewCount": 1821,
       "topComments": [],
-      "hotScore": 0.5982
+      "hotScore": 0.5863
     },
     {
       "id": "hupu-644846255",
@@ -1373,156 +1373,12 @@
       "url": "https://bbs.hupu.com/644846255.html",
       "author": "写球的牧子",
       "publishedAt": "2026-12-22T08:42:47+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
       "score": 5,
       "replyCount": 10,
-      "viewCount": 5591,
+      "viewCount": 5855,
       "topComments": [],
-      "hotScore": 0.5435
-    },
-    {
-      "id": "hupu-644843554",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "权威机构评选出的球迷心中杯赛排名",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644843554.html",
-      "author": "虎扑JR1036144509",
-      "publishedAt": "2026-12-22T06:11:31+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 4,
-      "replyCount": 8,
-      "viewCount": 1834,
-      "topComments": [],
-      "hotScore": 0.4943
-    },
-    {
-      "id": "hupu-644833308",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "最近才发现，隔壁有个区比英雄联盟区热度高六到八倍",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644833308.html",
-      "author": "BLG霍金之路2026",
-      "publishedAt": "2026-12-22T00:43:11+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 15,
-      "replyCount": 201,
-      "viewCount": 22652,
-      "topComments": [],
-      "hotScore": 0.4765
-    },
-    {
-      "id": "hupu-644829825",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "Viper：第四局靠队友躺赢；肩上背负着LPL赛区很多人的希望",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644829825.html",
-      "author": "虎扑游戏电竞资讯",
-      "publishedAt": "2026-12-21T16:51:30+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 25,
-      "replyCount": 95,
-      "viewCount": 76586,
-      "topComments": [],
-      "hotScore": 0.4757
-    },
-    {
-      "id": "hupu-644846080",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "[流言板]WE发布人员变动公告：下路选手Leave即日起加入队伍",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644846080.html",
-      "author": "虎扑游戏电竞资讯",
-      "publishedAt": "2026-12-22T08:32:28+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 27,
-      "replyCount": 71,
-      "viewCount": 33262,
-      "topComments": [],
-      "hotScore": 0.4746
-    },
-    {
-      "id": "hupu-644849567",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "[韩网翻译]Deft：去EDG因厂长，他是当时唯一让人觉得更强的中国选手",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644849567.html",
-      "author": "影无殇",
-      "publishedAt": "2026-12-22T12:09:24+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 23,
-      "replyCount": 73,
-      "viewCount": 45348,
-      "topComments": [],
-      "hotScore": 0.4504
-    },
-    {
-      "id": "hupu-644847923",
-      "sport": "lol",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑英雄联盟",
-      "title": "外网热议欧美如何重返S赛四强：八强抽个欧美内战；投入资源",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644847923.html",
-      "author": "虎扑JR2091447413",
-      "publishedAt": "2026-12-22T10:27:36+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 27,
-      "replyCount": 65,
-      "viewCount": 24725,
-      "topComments": [],
-      "hotScore": 0.443
-    },
-    {
-      "id": "hupu-644845011",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "布斯克茨好像犯了和普约尔同样的错误啊",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644845011.html",
-      "author": "虎扑JR0357340642",
-      "publishedAt": "2026-12-22T07:27:47+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 3,
-      "replyCount": 5,
-      "viewCount": 1716,
-      "topComments": [],
-      "hotScore": 0.4189
-    },
-    {
-      "id": "hupu-644854734",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "球王只有一个",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644854734.html",
-      "author": "开云地址",
-      "publishedAt": "2026-12-22T17:32:53+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 1,
-      "replyCount": 5,
-      "viewCount": 914,
-      "topComments": [],
-      "hotScore": 0.3996
+      "hotScore": 0.5552
     },
     {
       "id": "hupu-644850346",
@@ -1535,48 +1391,138 @@
       "url": "https://bbs.hupu.com/644850346.html",
       "author": "张电视Zzz",
       "publishedAt": "2026-12-22T12:53:01+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 21,
-      "replyCount": 72,
-      "viewCount": 41575,
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 26,
+      "replyCount": 81,
+      "viewCount": 52297,
       "topComments": [],
-      "hotScore": 0.3866
+      "hotScore": 0.501
     },
     {
-      "id": "hupu-644850868",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "12.22(周二/今日足球推荐/数据详解)昨晚顺利全垒打，完美。",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644850868.html",
-      "author": "真实弟",
-      "publishedAt": "2026-12-22T13:20:17+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 0,
-      "replyCount": 6,
-      "viewCount": 436,
-      "topComments": [],
-      "hotScore": 0.3774
-    },
-    {
-      "id": "hupu-644838544",
+      "id": "hupu-644849567",
       "sport": "lol",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑英雄联盟",
-      "title": "希然主持CCTV6《佳片有约》，采访漫威导演及高管聊《复联5》",
+      "title": "[韩网翻译]Deft：去EDG因厂长，他是当时唯一让人觉得更强的中国选手",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644838544.html",
-      "author": "黄金的风徐徐吹",
-      "publishedAt": "2026-12-22T03:16:12+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 15,
-      "replyCount": 75,
-      "viewCount": 203544,
+      "url": "https://bbs.hupu.com/644849567.html",
+      "author": "影无殇",
+      "publishedAt": "2026-12-22T12:09:24+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 22,
+      "replyCount": 85,
+      "viewCount": 57583,
       "topComments": [],
-      "hotScore": 0.3731
+      "hotScore": 0.4937
+    },
+    {
+      "id": "hupu-644833308",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "最近才发现，隔壁有个区比英雄联盟区热度高六到八倍",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644833308.html",
+      "author": "BLG霍金之路2026",
+      "publishedAt": "2026-12-22T00:43:11+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 16,
+      "replyCount": 204,
+      "viewCount": 27118,
+      "topComments": [],
+      "hotScore": 0.483
+    },
+    {
+      "id": "hupu-644843554",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "权威机构评选出的球迷心中杯赛排名",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644843554.html",
+      "author": "虎扑JR1036144509",
+      "publishedAt": "2026-12-22T06:11:31+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 4,
+      "replyCount": 8,
+      "viewCount": 1915,
+      "topComments": [],
+      "hotScore": 0.464
+    },
+    {
+      "id": "hupu-644857054",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "依旧快乐！土耳其杯上，对手送大礼卢卡库错失单刀球",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644857054.html",
+      "author": "阿诺阿诺阿诺德",
+      "publishedAt": "2026-12-23T00:44:49+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 2,
+      "replyCount": 8,
+      "viewCount": 3365,
+      "topComments": [],
+      "hotScore": 0.4445
+    },
+    {
+      "id": "hupu-644846080",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "[流言板]WE发布人员变动公告：下路选手Leave即日起加入队伍",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644846080.html",
+      "author": "虎扑游戏电竞资讯",
+      "publishedAt": "2026-12-22T08:32:28+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 27,
+      "replyCount": 72,
+      "viewCount": 35204,
+      "topComments": [],
+      "hotScore": 0.4389
+    },
+    {
+      "id": "hupu-644847923",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "外网热议欧美如何重返S赛四强：八强抽个欧美内战；投入资源",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644847923.html",
+      "author": "虎扑JR2091447413",
+      "publishedAt": "2026-12-22T10:27:36+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 28,
+      "replyCount": 69,
+      "viewCount": 28085,
+      "topComments": [],
+      "hotScore": 0.4311
+    },
+    {
+      "id": "hupu-644841824",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "2002世界杯夺冠热门是谁？大罗是金靴热门吗？",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644841824.html",
+      "author": "用户0159424023",
+      "publishedAt": "2026-12-22T05:03:02+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 2,
+      "replyCount": 10,
+      "viewCount": 975,
+      "topComments": [],
+      "hotScore": 0.4266
     },
     {
       "id": "hupu-644849064",
@@ -1589,30 +1535,48 @@
       "url": "https://bbs.hupu.com/644849064.html",
       "author": "虎扑游戏电竞资讯",
       "publishedAt": "2026-12-22T11:41:19+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 14,
-      "replyCount": 78,
-      "viewCount": 69616,
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 16,
+      "replyCount": 81,
+      "viewCount": 79137,
       "topComments": [],
-      "hotScore": 0.3675
+      "hotScore": 0.4029
     },
     {
-      "id": "hupu-644838340",
+      "id": "hupu-644851677",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "BLG专门请了涂鸦老师给Diable在基地里做了一个涂鸦",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644851677.html",
+      "author": "张电视Zzz",
+      "publishedAt": "2026-12-22T14:02:08+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 20,
+      "replyCount": 73,
+      "viewCount": 80564,
+      "topComments": [],
+      "hotScore": 0.3779
+    },
+    {
+      "id": "hupu-644845011",
       "sport": "football",
       "platform": "hupu",
       "region": "china",
       "board": "虎扑足球话题区",
-      "title": "有个疑问，罗哥在禁区摔倒的次数有没有一万次了？这可是比罗哥的千球伟业更加旷古烁今，毕竟千球伟业贝利和罗马里奥都完成了，梅西加上西乙的进球也过千了，但禁区内的艺术表演过万也只有罗哥独有了",
+      "title": "布斯克茨好像犯了和普约尔同样的错误啊",
       "excerpt": "",
-      "url": "https://bbs.hupu.com/644838340.html",
-      "author": "蓝牙进球第一人",
-      "publishedAt": "2026-12-22T03:10:54+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 0,
-      "replyCount": 6,
-      "viewCount": 1146,
+      "url": "https://bbs.hupu.com/644845011.html",
+      "author": "虎扑JR0357340642",
+      "publishedAt": "2026-12-22T07:27:47+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 3,
+      "replyCount": 5,
+      "viewCount": 2199,
       "topComments": [],
-      "hotScore": 0.3491
+      "hotScore": 0.3465
     },
     {
       "id": "hupu-644834485",
@@ -1625,12 +1589,12 @@
       "url": "https://bbs.hupu.com/644834485.html",
       "author": "内马尔的妹妹",
       "publishedAt": "2026-12-22T01:33:22+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 3,
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 4,
       "replyCount": 4,
-      "viewCount": 4502,
+      "viewCount": 4542,
       "topComments": [],
-      "hotScore": 0.3473
+      "hotScore": 0.3406
     },
     {
       "id": "hupu-644840543",
@@ -1643,12 +1607,66 @@
       "url": "https://bbs.hupu.com/644840543.html",
       "author": "巴黎败日耳曼篮球排球联合队",
       "publishedAt": "2026-12-22T04:12:04+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 22,
-      "replyCount": 65,
-      "viewCount": 30117,
+      "replyCount": 68,
+      "viewCount": 31733,
       "topComments": [],
-      "hotScore": 0.3309
+      "hotScore": 0.3243
+    },
+    {
+      "id": "hupu-644850868",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "12.22(周二/今日足球推荐/数据详解)昨晚顺利全垒打，完美。",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644850868.html",
+      "author": "真实弟",
+      "publishedAt": "2026-12-22T13:20:17+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 0,
+      "replyCount": 7,
+      "viewCount": 496,
+      "topComments": [],
+      "hotScore": 0.3049
+    },
+    {
+      "id": "hupu-644838544",
+      "sport": "lol",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑英雄联盟",
+      "title": "希然主持CCTV6《佳片有约》，采访漫威导演及高管聊《复联5》",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644838544.html",
+      "author": "黄金的风徐徐吹",
+      "publishedAt": "2026-12-22T03:16:12+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 13,
+      "replyCount": 76,
+      "viewCount": 210248,
+      "topComments": [],
+      "hotScore": 0.2717
+    },
+    {
+      "id": "hupu-644838340",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "有个疑问，罗哥在禁区摔倒的次数有没有一万次了？这可是比罗哥的千球伟业更加旷古烁今，毕竟千球伟业贝利和罗马里奥都完成了，梅西加上西乙的进球也过千了，但禁区内的艺术表演过万也只有罗哥独有了",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644838340.html",
+      "author": "蓝牙进球第一人",
+      "publishedAt": "2026-12-22T03:10:54+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 0,
+      "replyCount": 6,
+      "viewCount": 1232,
+      "topComments": [],
+      "hotScore": 0.2583
     },
     {
       "id": "hupu-644843367",
@@ -1661,48 +1679,12 @@
       "url": "https://bbs.hupu.com/644843367.html",
       "author": "甜的不能再甜的甜瓜",
       "publishedAt": "2026-12-22T06:02:39+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
       "score": 0,
       "replyCount": 5,
       "viewCount": 450,
       "topComments": [],
-      "hotScore": 0.3203
-    },
-    {
-      "id": "hupu-644835210",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "拉什福德和龟，当年并称双娇，现在。。。所以男人啊，少喝点。",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644835210.html",
-      "author": "虎扑JR0221930053",
-      "publishedAt": "2026-12-22T01:55:48+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 1,
-      "replyCount": 4,
-      "viewCount": 1499,
-      "topComments": [],
-      "hotScore": 0.3009
-    },
-    {
-      "id": "hupu-644832309",
-      "sport": "football",
-      "platform": "hupu",
-      "region": "china",
-      "board": "虎扑足球话题区",
-      "title": "抖音上点赞最多的100条体育视频，足球视频共50条点赞占比50%",
-      "excerpt": "",
-      "url": "https://bbs.hupu.com/644832309.html",
-      "author": "虎扑JR1224603233",
-      "publishedAt": "2026-12-21T23:14:28+00:00",
-      "collectedAt": "2026-12-22T21:29:23.104258+00:00",
-      "score": 0,
-      "replyCount": 4,
-      "viewCount": 1424,
-      "topComments": [],
-      "hotScore": 0.2461
+      "hotScore": 0.2478
     },
     {
       "id": "hupu-644828549",
@@ -1715,12 +1697,30 @@
       "url": "https://bbs.hupu.com/644828549.html",
       "author": "黑心波比",
       "publishedAt": "2026-12-21T16:01:20+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
       "score": 14,
-      "replyCount": 71,
-      "viewCount": 37785,
+      "replyCount": 72,
+      "viewCount": 38361,
       "topComments": [],
-      "hotScore": 0.2392
+      "hotScore": 0.2273
+    },
+    {
+      "id": "hupu-644835210",
+      "sport": "football",
+      "platform": "hupu",
+      "region": "china",
+      "board": "虎扑足球话题区",
+      "title": "拉什福德和龟，当年并称双娇，现在。。。所以男人啊，少喝点。",
+      "excerpt": "",
+      "url": "https://bbs.hupu.com/644835210.html",
+      "author": "虎扑JR0221930053",
+      "publishedAt": "2026-12-22T01:55:48+00:00",
+      "collectedAt": "2026-12-23T01:47:07.644307+00:00",
+      "score": 1,
+      "replyCount": 4,
+      "viewCount": 1555,
+      "topComments": [],
+      "hotScore": 0.2232
     },
     {
       "id": "hupu-644845905",
@@ -1733,12 +1733,12 @@
       "url": "https://bbs.hupu.com/644845905.html",
       "author": "黑心波比",
       "publishedAt": "2026-12-22T08:22:32+00:00",
-      "collectedAt": "2026-12-22T21:29:25.734991+00:00",
-      "score": 13,
-      "replyCount": 62,
-      "viewCount": 47997,
+      "collectedAt": "2026-12-23T01:47:10.098732+00:00",
+      "score": 12,
+      "replyCount": 64,
+      "viewCount": 51042,
       "topComments": [],
-      "hotScore": 0.1636
+      "hotScore": 0.1516
     }
   ]
 }
